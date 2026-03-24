@@ -1,0 +1,169 @@
+/* 1. RESET & CONFIGURACIÓN BASE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #102a43;
+    line-height: 1.6;
+}
+
+/* 2. TIPOGRAFÍA (Títulos y Párrafos) */
+
+h2 {
+    margin-bottom: 12px;
+    color: #243b53; 
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    font-size: 1.1rem;
+    color: #243b53;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+p {
+    color: #486581;
+    font-size: 0.95rem;
+}
+
+.emoji {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* 3. HEADER (Logo y Título centrado) */
+
+header {
+    background-color: #102a43;
+    color: white;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    border-bottom: 4px solid #48bb78;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.logo-container-start {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.logo-container-end {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.logo-header {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+}
+
+header h1 {
+    flex: 2;
+    text-align: center;
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+/* 4. LAYOUT PRINCIPAL (Sistema de Columnas) */
+
+.layout-principal {
+    display: flex;
+    max-width: 1400px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.columna {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* 5. COMPONENTES DE VÍDEO */
+
+.video-wrapper {
+    background: #000;
+    border-radius: 12px;
+    overflow: hidden;
+    line-height: 0;
+    box-shadow: 0 8px 16px rgba(16, 42, 67, 0.15);
+    border: 1px solid #d9e2ec;
+}
+
+video {
+    width: 100%;
+    height: auto;
+}
+
+.info-bajo-video {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.info-bajo-video h2 {
+    margin-bottom: 8px;
+}
+
+/* 6. BLOQUES DE CONTENIDO (Inferiores y Laterales) */
+
+.grupo-bloques {
+    display: flex;
+    gap: 20px;
+}
+
+.bloque, .bloque-largo {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(16, 42, 67, 0.05);
+    border-left: 4px solid #48bb78;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.bloque {
+    flex: 1;
+}
+
+.bloque-largo {
+    flex: 2;
+}
+
+.bloque:hover, .bloque-largo:hover {
+    transform: translateY(-5px);
+    border-color: #627d98;
+}
+
+/* 7. FOOTER */
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #102a43;
+    color: #bcccdc;
+    margin-top: 40px;
+}

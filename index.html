@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="icon" type="image/png" sizes="16x16" href="media/images/favicon-16.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="media/images/favicon-32.png">
+        <link rel="icon" type="image/png" sizes="64x64" href="media/images/favicon-64.png">
+
+        <title>TTT</title>
+
+        <link rel="stylesheet" href="css/main.css">
+    </head>
+
+    <body>
+        <header>
+            <div class="header-content">
+                <div class="logo-container-start">
+                    <img src="media/images/juegos_olimpicos.png" alt="Logo" class="logo-header">
+                </div>
+                <h1>Mi Tablero de Contenido</h1>
+                <div class="logo-container-end">
+                    <img src="media/images/uib.png" alt="Logo" class="logo-header">
+                </div>
+            </div>
+        </header>
+
+        <main class="layout-principal">
+            <section class="columna">
+                <div class="video-wrapper">
+                    <video id="miVideo" controls>
+                        <source src="media/video/olimpiades.mp4" type="video/mp4">
+                        <track kind="metadata" src="datos.vtt" default>
+                    </video>
+                </div>
+
+                <div class="info-bajo-video">
+                    <h2>Nombre del Deporte</h2>
+                    <p>Datos generales del vídeo.</p>
+                </div>
+            </section>
+
+            <section class="columna">
+                <div class="grupo-bloques">
+                    <section class="bloque">
+                        <div class="emoji">📊</div>
+                        <h3>Marcador</h3>
+                        <p id="marcador">Puntos: 0</p>
+                    </section>
+                </div>
+
+                <div class="grupo-bloques">
+                    <section class="bloque">
+                        <div class="emoji">⏱️</div>
+                        <h3>Cronómetro</h3>
+                        <p id="tiempo">00:00</p>
+                    </section>
+
+                    <section class="bloque">
+                        <div class="emoji">⏱️</div>
+                        <h3>Cronómetro</h3>
+                        <p id="tiempo">00:00</p>
+                    </section>
+                </div>
+
+                <div class="grupo-bloques">
+                    <section class="bloque">
+                        <div class="emoji">📊</div>
+                        <h3>Marcador</h3>
+                        <p id="marcador">Puntos: 0</p>
+                    </section>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Estructura de bloques lista para usar</p>
+        </footer>
+
+        <script src="main.js"></script>
+    </body>
+</html>
